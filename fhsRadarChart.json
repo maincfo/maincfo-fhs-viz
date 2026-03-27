@@ -1,0 +1,102 @@
+{
+  "data": [
+    {
+      "id": "categoryDimension",
+      "label": "Category",
+      "type": "DIMENSION",
+      "elements": {
+        "minElements": 1,
+        "maxElements": 1
+      }
+    },
+    {
+      "id": "scoreMetric",
+      "label": "Score",
+      "type": "METRIC",
+      "elements": {
+        "minElements": 1,
+        "maxElements": 1
+      }
+    }
+  ],
+  "style": [
+    {
+      "id": "chartStyle",
+      "label": "Chart Style",
+      "elements": [
+        {
+          "id": "brandColor",
+          "label": "Brand Color",
+          "type": "FILL_COLOR",
+          "defaultValue": "#2563EB"
+        },
+        {
+          "id": "fillOpacity",
+          "label": "Fill Opacity",
+          "type": "SELECT_SINGLE",
+          "defaultValue": "0.25",
+          "options": [
+            {"value": "0.15", "label": "Light"},
+            {"value": "0.25", "label": "Medium"},
+            {"value": "0.35", "label": "Bold"}
+          ]
+        },
+        {
+          "id": "showLabels",
+          "label": "Show Category Labels",
+          "type": "CHECKBOX",
+          "defaultValue": true
+        },
+        {
+          "id": "showScoreValues",
+          "label": "Show Score Values",
+          "type": "CHECKBOX",
+          "defaultValue": true
+        },
+        {
+          "id": "showGridLines",
+          "label": "Show Grid Lines",
+          "type": "CHECKBOX",
+          "defaultValue": true
+        }
+      ]
+    },
+    {
+      "id": "thresholdStyle",
+      "label": "Score Thresholds",
+      "elements": [
+        {
+          "id": "greenThreshold",
+          "label": "Green Threshold (≥)",
+          "type": "TEXTINPUT",
+          "defaultValue": "75"
+        },
+        {
+          "id": "amberThreshold",
+          "label": "Amber Threshold (≥)",
+          "type": "TEXTINPUT",
+          "defaultValue": "45"
+        },
+        {
+          "id": "greenColor",
+          "label": "Green Color",
+          "type": "FILL_COLOR",
+          "defaultValue": "#22C55E"
+        },
+        {
+          "id": "amberColor",
+          "label": "Amber Color",
+          "type": "FILL_COLOR",
+          "defaultValue": "#F59E0B"
+        },
+        {
+          "id": "redColor",
+          "label": "Red Color",
+          "type": "FILL_COLOR",
+          "defaultValue": "#EF4444"
+        }
+      ]
+    }
+  ],
+  "interactions": []
+}

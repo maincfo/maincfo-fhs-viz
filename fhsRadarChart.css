@@ -1,0 +1,103 @@
+/**
+ * FHS Radar Chart Styles
+ * MainCFO Financial Health Score Visualization
+ */
+
+/* Container */
+#container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: transparent;
+}
+
+/* SVG Container */
+.fhs-radar-svg {
+  overflow: visible;
+}
+
+/* Grid circles */
+.fhs-grid-circle {
+  fill: none;
+  stroke: #E5E7EB;
+  stroke-width: 1;
+  stroke-dasharray: 4, 4;
+}
+
+/* Grid level labels */
+.fhs-grid-label {
+  font-size: 10px;
+  fill: #9CA3AF;
+  font-weight: 400;
+}
+
+/* Axis lines */
+.fhs-axis-line {
+  stroke: #E5E7EB;
+  stroke-width: 1;
+}
+
+/* Data polygon */
+.fhs-data-polygon {
+  transition: fill-opacity 0.2s ease;
+}
+
+/* Data dots */
+.fhs-data-dot {
+  transition: r 0.2s ease;
+  cursor: pointer;
+}
+
+.fhs-data-dot:hover {
+  r: 8;
+}
+
+/* Category labels */
+.fhs-category-label {
+  font-size: 11px;
+  font-weight: 500;
+  fill: #1E2A3A;
+}
+
+/* Score labels */
+.fhs-score-label {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* No data message */
+.fhs-no-data {
+  color: #6B7280;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Error message */
+.fhs-error {
+  color: #EF4444;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px;
+  background: #FEF2F2;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 400px) {
+  .fhs-category-label {
+    font-size: 9px;
+  }
+  
+  .fhs-score-label {
+    font-size: 10px;
+  }
+  
+  .fhs-grid-label {
+    font-size: 8px;
+  }
+}

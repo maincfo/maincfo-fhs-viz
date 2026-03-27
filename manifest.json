@@ -1,0 +1,25 @@
+{
+    "name": "FHS Radar Chart",
+    "organization": "MainCFO",
+    "description": "Financial Health Score radar chart visualization for fractional CFO dashboards",
+    "logoUrl": "",
+    "organizationUrl": "https://maincfo.com",
+    "supportUrl": "https://maincfo.com",
+    "privacyPolicyUrl": "",
+    "termsOfServiceUrl": "",
+    "packageUrl": "",
+    "devMode": false,
+    "components": [
+          {
+                  "id": "fhsRadarChart",
+                  "name": "FHS Radar Chart",
+                  "description": "12-category Financial Health Score radar chart with color-coded thresholds",
+                  "iconUrl": "",
+                  "resource": {
+                            "js": "fhsRadarChart.js",
+                            "config": "fhsRadarChart.json",
+                            "css": "fhsRadarChart.css"
+                  }
+          }
+    ]
+}
